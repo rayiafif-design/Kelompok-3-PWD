@@ -1,0 +1,667 @@
+:root {
+  --bg: #0f3b3a;
+  --bg-deep: #092625;
+  --bg-card: #144847;
+  --paper: #fbfaf6;
+  --ink: #12302f;
+  --ink-soft: #4b6362;
+  --accent: #f2b705;
+  --accent-hover: #ffca28;
+  --muted: #b9d1cc;
+  --line: #dfe6e3;
+  --radius: 18px;
+  --shadow: 0 14px 34px rgba(0, 0, 0, 0.25);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; background: var(--bg-deep); }
+body {
+  min-height: 100vh;
+  font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  color: #fff;
+  background:
+    radial-gradient(circle at 15% 10%, rgba(27, 86, 84, 0.85) 0%, transparent 45%),
+    radial-gradient(circle at 85% 30%, rgba(242, 183, 5, 0.12) 0%, transparent 40%),
+    var(--bg);
+  padding-bottom: 100px;
+  line-height: 1.6;
+}
+
+/* ---------- NAVBAR ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(9, 38, 37, 0.88);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.nav-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #fff;
+}
+.brand-logo {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: var(--bg-deep);
+  display: grid;
+  place-items: center;
+  font-family: "Bricolage Grotesque", serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  border: 2px solid var(--paper);
+}
+.brand-text span {
+  display: block;
+  font-family: "Bricolage Grotesque", serif;
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+}
+.brand-text small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+}
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--accent); }
+.nav-cta {
+  background: var(--accent);
+  color: var(--bg-deep) !important;
+  padding: 9px 18px;
+  border-radius: 999px;
+  font-weight: 700 !important;
+  transition: transform 0.2s, background 0.2s !important;
+}
+.nav-cta:hover {
+  background: var(--accent-hover);
+  transform: translateY(-1px);
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* ---------- HERO SECTION ---------- */
+.hero {
+  padding: 56px 0 48px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+}
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(242, 183, 5, 0.16);
+  border: 1px solid rgba(242, 183, 5, 0.4);
+  color: var(--accent);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+.hero h1 {
+  font-family: "Bricolage Grotesque", serif;
+  font-weight: 800;
+  font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+  line-height: 1.12;
+  margin-bottom: 16px;
+}
+.hero h1 span { color: var(--accent); }
+.hero p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  max-width: 52ch;
+  margin-bottom: 28px;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  border: 0;
+  padding: 14px 24px;
+  border-radius: 14px;
+  text-decoration: none;
+  transition: transform 0.18s, background 0.18s, box-shadow 0.18s;
+}
+.btn-primary {
+  background: var(--accent);
+  color: var(--bg-deep);
+  box-shadow: 0 8px 20px rgba(242, 183, 5, 0.25);
+}
+.btn-primary:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+}
+.btn-outline {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Hero Visual / Slot Gambar Warkop */
+.hero-media {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #0b2e2d;
+  border: 2px dashed rgba(255, 255, 255, 0.28);
+  box-shadow: var(--shadow);
+  aspect-ratio: 4 / 3;
+}
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.hero-media-caption {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  background: rgba(9, 38, 37, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 12px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+/* ---------- SECTION HEADER ---------- */
+.section {
+  padding: 56px 0 20px;
+}
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.section-head h2 {
+  font-family: "Bricolage Grotesque", serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 800;
+}
+.section-head p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ---------- FASILITAS & GALERI WARKOP ---------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.gallery-card {
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform 0.2s;
+}
+.gallery-card:hover { transform: translateY(-4px); }
+.gallery-img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background: #0b2e2d;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+  display: block;
+}
+.gallery-body {
+  padding: 18px;
+}
+.gallery-body h3 {
+  font-family: "Bricolage Grotesque", serif;
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+  color: var(--accent);
+}
+.gallery-body p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* ---------- VIDEO PROFIL ---------- */
+.video-wrapper {
+  background: #0b2e2d;
+  border: 2px dashed rgba(255, 255, 255, 0.25);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.video-wrapper video {
+  width: 100%;
+  max-height: 480px;
+  display: block;
+  background: #071e1d;
+}
+
+/* ---------- FILTER KATEGORI MENU ---------- */
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 26px;
+}
+.tab-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--muted);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 9px 18px;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.tab-btn.active, .tab-btn:hover {
+  background: var(--accent);
+  color: var(--bg-deep);
+  border-color: var(--accent);
+}
+
+/* ---------- GRID KATALOG MENU ---------- */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 20px;
+}
+.menu-card {
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s;
+}
+.menu-card:hover { transform: translateY(-3px); }
+.menu-thumb {
+  position: relative;
+  width: 100%;
+  height: 175px;
+  background: #dfe6e3;
+  border-bottom: 1px dashed #c4d0cc;
+  overflow: hidden;
+}
+.menu-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.menu-cat-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(15, 59, 58, 0.9);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.menu-info {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+  gap: 14px;
+}
+.menu-title {
+  font-family: "Bricolage Grotesque", serif;
+  font-weight: 800;
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+.menu-desc {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  margin-top: 4px;
+}
+.menu-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.menu-price {
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--bg);
+}
+.btn-add {
+  background: var(--bg);
+  color: #fff;
+  border: 0;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-add:hover { background: #185856; }
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.stepper button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--bg);
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+.stepper .qty {
+  min-width: 18px;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* ---------- LOKASI & KONTAK ---------- */
+.info-box {
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 22px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+  align-items: center;
+  box-shadow: var(--shadow);
+}
+.info-box h3 {
+  font-family: "Bricolage Grotesque", serif;
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+.info-address {
+  color: var(--ink-soft);
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+}
+.info-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.btn-dark {
+  background: var(--bg);
+  color: #fff;
+  padding: 11px 18px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+.btn-light {
+  background: transparent;
+  color: var(--ink);
+  border: 2px solid var(--line);
+  padding: 10px 16px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+.social-pills {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.social-pill {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #f1f4f3;
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 700;
+  transition: background 0.2s;
+}
+.social-pill:hover { background: #e3eae8; }
+
+/* ---------- FLOATING CART BAR ---------- */
+.cart-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 35;
+  padding: 14px 20px calc(14px + env(safe-area-inset-bottom, 0px));
+  background: rgba(9, 38, 37, 0.95);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  transform: translateY(110%);
+  transition: transform 0.25s ease;
+}
+.cart-bar.show { transform: translateY(0); }
+.cart-bar-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+.cart-bar .btn {
+  width: 100%;
+  justify-content: space-between;
+  padding: 15px 22px;
+  font-size: 1rem;
+}
+
+/* ---------- DIALOG PESANAN & QR KONFIRMASI WHATSAPP ---------- */
+dialog {
+  width: min(520px, calc(100% - 28px));
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
+  margin: auto;
+  border: 0;
+  border-radius: 22px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+dialog::backdrop { background: rgba(0, 0, 0, 0.68); backdrop-filter: blur(4px); }
+dialog h3 {
+  font-family: "Bricolage Grotesque", serif;
+  font-size: 1.4rem;
+  margin-bottom: 14px;
+}
+.cart-list { list-style: none; margin-bottom: 14px; }
+.cart-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.95rem;
+}
+.total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 800;
+  font-size: 1.15rem;
+  margin: 10px 0 18px;
+  color: var(--bg);
+}
+label {
+  display: block;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin: 12px 0 5px;
+}
+input, textarea {
+  width: 100%;
+  font: inherit;
+  color: var(--ink);
+  padding: 11px 14px;
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  background: #fff;
+}
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--bg);
+}
+textarea { resize: vertical; min-height: 72px; }
+.actions {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+.error {
+  color: #b3261e;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-top: 10px;
+  min-height: 1.2em;
+}
+
+/* Kotak QR Konfirmasi Pembayaran WhatsApp */
+.qr-payment-box {
+  margin-top: 18px;
+  padding: 20px;
+  background: #fff;
+  border: 2px dashed var(--bg);
+  border-radius: 18px;
+  text-align: center;
+  display: none;
+}
+.qr-payment-box.active { display: block; }
+.qr-payment-box h4 {
+  font-family: "Bricolage Grotesque", serif;
+  font-size: 1.15rem;
+  color: var(--bg);
+  margin-bottom: 6px;
+}
+.qr-payment-box p {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+  margin-bottom: 14px;
+}
+#wa-qrcode {
+  display: inline-flex;
+  padding: 12px;
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  margin-bottom: 14px;
+}
+.qr-direct-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #128c7e;
+  text-decoration: underline;
+}
+
+/* Toast & Footer */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 86px;
+  transform: translate(-50%, 20px);
+  background: var(--paper);
+  color: var(--ink);
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s, transform 0.2s;
+  z-index: 60;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+footer {
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* ---------- RESPONSIVE MOBILE & TABLET ---------- */
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 36px 0 32px;
+    gap: 28px;
+  }
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+  .info-box {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .nav-links { display: none; }
+  .hero-actions .btn { width: 100%; }
+}

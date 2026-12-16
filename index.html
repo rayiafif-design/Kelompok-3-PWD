@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WARMANGJI | Warkop, Masakan Betawi, Meeting Room</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="brand-logo">W</div>
+        <div class="brand-text">
+          <span>WARMANGJI</span>
+          <small>Warkop &bull; Masakan Betawi &bull; Meeting Room</small>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#tentang">Suasana</a></li>
+        <li><a href="#katalog">Menu</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+        <li><a href="#katalog" class="nav-cta">Pesan Sekarang</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <header class="container hero">
+    <div>
+      <div class="hero-badge">&#9749; Buka Setiap Hari &bull; Jatiasih, Bekasi</div>
+      <h1>Ngopi Santai, Kuliner <span>Betawi Asli</span>, &amp; Ruang Rapat Nyaman.</h1>
+      <p>
+        Nikmati racikan kopi hangat, hidangan khas Betawi autentik, hingga fasilitas meeting room yang kondusif untuk kerja maupun kumpul komunitas di WARMANGJI.
+      </p>
+      <div class="hero-actions">
+        <a href="#katalog" class="btn btn-primary">Pilih Menu &amp; Pesan</a>
+        <a href="https://drive.google.com/file/d/1l72AQ-8RLHwMIbnLrjGM25kWHnWEmWMJ/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-outline">
+          Lihat Buku Menu (PDF)
+        </a>
+      </div>
+    </div>
+
+    <!-- ISI src DENGAN NAMA FILE FOTO ANDA (contoh: images/warkop.jpg) -->
+    <div class="hero-media">
+      <img src="" alt="Foto Suasana WARMANGJI">
+      <div class="hero-media-caption">
+        <span><strong>WARMANGJI Bekasi</strong> &mdash; Tempat Nongkrong &amp; Kerja</span>
+        <span style="color: var(--accent); font-weight: 700;">Free Wi-Fi</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= FASILITAS & GALERI WARKOP ================= -->
+  <section id="tentang" class="container section">
+    <div class="section-head">
+      <div>
+        <h2>Kenapa Nongkrong di WARMANGJI?</h2>
+        <p>Tiga konsep dalam satu tempat yang pas untuk semua suasana.</p>
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <article class="gallery-card">
+        <!-- ISI src DENGAN FOTO AREA WARKOP -->
+        <img class="gallery-img" src="" alt="Area Warkop">
+        <div class="gallery-body">
+          <h3>Area Warkop Santai</h3>
+          <p>Kopi hitam, kopi susu, hingga camilan hangat teman ngobrol santai bersama teman.</p>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <!-- ISI src DENGAN FOTO MASAKAN BETAWI -->
+        <img class="gallery-img" src="" alt="Masakan Betawi">
+        <div class="gallery-body">
+          <h3>Masakan Betawi Autentik</h3>
+          <p>Sajian Soto Betawi, Nasi Uduk, Gado-gado, dan Kerak Telor dengan bumbu rempah pilihan.</p>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <!-- ISI src DENGAN FOTO MEETING ROOM -->
+        <img class="gallery-img" src="" alt="Meeting Room">
+        <div class="gallery-body">
+          <h3>Meeting Room Nyaman</h3>
+          <p>Ruangan privat ber-AC untuk rapat kerja, diskusi tim, maupun acara komunitas.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= SLOT VIDEO (OPSIONAL) ================= -->
+  <section id="video-profil" class="container section">
+    <div class="section-head">
+      <div>
+        <h2>Suasana &amp; Profil WARMANGJI</h2>
+        <p>Cuplikan suasana tempat dan penyajian hidangan kami.</p>
+      </div>
+    </div>
+    <div class="video-wrapper">
+      <!-- ISI src VIDEO DAN poster THUMBNAIL ANDA (contoh: video/profil.mp4) -->
+      <video controls poster="">
+        <source src="" type="video/mp4">
+        Browser Anda tidak mendukung pemutaran video.
+      </video>
+    </div>
+  </section>
+
+  <!-- ================= KATALOG & PEMESANAN MENU ================= -->
+  <section id="katalog" class="container section">
+    <div class="section-head">
+      <div>
+        <h2>Menu &amp; Pesan Online</h2>
+        <p>Pilih menu favorit Anda, lalu konfirmasi pesanan melalui QR WhatsApp saat pembayaran.</p>
+      </div>
+    </div>
+
+    <div class="filter-tabs" id="filter-tabs">
+      <button class="tab-btn active" data-cat="Semua" type="button">Semua Menu</button>
+      <button class="tab-btn" data-cat="Makanan" type="button">Makanan</button>
+      <button class="tab-btn" data-cat="Minuman" type="button">Minuman</button>
+      <button class="tab-btn" data-cat="Camilan" type="button">Camilan</button>
+    </div>
+
+    <div class="menu-grid" id="menu-grid"></div>
+  </section>
+
+  <!-- ================= LOKASI & KONTAK ================= -->
+  <section id="lokasi" class="container section">
+    <div class="info-box">
+      <div>
+        <h3>Lokasi WARMANGJI</h3>
+        <p class="info-address">
+          Jl. Sirojul Munir No.003, RT.001, Kp Cakung, Kec. Jatiasih, Kota Bekasi, Jawa Barat 17426
+        </p>
+        <div class="info-actions">
+          <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Sirojul+Munir+No.003+Kp+Cakung+Jatiasih+Bekasi+17426" target="_blank" rel="noopener" class="btn btn-dark">
+            Buka di Google Maps
+          </a>
+          <button id="copy-address" type="button" class="btn btn-light">Salin Alamat</button>
+        </div>
+      </div>
+
+      <div class="social-pills">
+        <!-- GANTI username Instagram -->
+        <a href="https://instagram.com/GANTI_USERNAME_INSTAGRAM" target="_blank" rel="noopener" class="social-pill">
+          <span>&#128247; Instagram @WARMANGJI</span>
+        </a>
+        <a href="https://wa.me/6285111552606" target="_blank" rel="noopener" class="social-pill">
+          <span>&#128172; Chat WhatsApp Kasir / Reservasi</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="container">
+    &copy; <span id="year"></span> WARMANGJI &mdash; Warkop, Masakan Betawi, Meeting Room.
+  </footer>
+
+  <!-- ================= SLOT AUDIO NOTIFIKASI / LATAR (OPSIONAL) ================= -->
+  <!-- ISI src DENGAN FILE AUDIO ANDA (contoh: audio/notif.mp3) -->
+  <audio id="notif-audio" src="" preload="none"></audio>
+
+  <!-- ================= FLOATING CART BAR ================= -->
+  <div class="cart-bar" id="cart-bar">
+    <div class="cart-bar-inner">
+      <button class="btn btn-primary" id="open-cart" type="button">
+        <span id="cart-count">0 item terpilih</span>
+        <span>Checkout &bull; <strong id="cart-total">Rp0</strong></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ================= DIALOG CHECKOUT & QR WHATSAPP ================= -->
+  <dialog id="cart-dialog" aria-labelledby="cart-title">
+    <h3 id="cart-title">Ringkasan Pesanan</h3>
+    <ul class="cart-list" id="cart-list"></ul>
+    <div class="total"><span>Total Pembayaran</span><span id="dialog-total">Rp0</span></div>
+
+    <label for="table-input">Nomor Meja</label>
+    <input id="table-input" type="text" inputmode="numeric" placeholder="Contoh: 5" autocomplete="off">
+
+    <label for="name-input">Nama Pemesan</label>
+    <input id="name-input" type="text" placeholder="Masukkan nama Anda" autocomplete="name">
+
+    <label for="note-input">Catatan Pesanan (opsional)</label>
+    <textarea id="note-input" placeholder="Contoh: kopi sedikit gula, sambal dipisah"></textarea>
+
+    <div class="error" id="error" role="alert"></div>
+
+    <div class="actions">
+      <button class="btn btn-primary" id="generate-payment-qr" type="button">
+        Tampilkan QR Konfirmasi WhatsApp
+      </button>
+      <button class="btn btn-light" id="close-cart" type="button">Kembali Pilih Menu</button>
+    </div>
+
+    <!-- SATU QR CODE KONFIRMASI ORDER KE WHATSAPP -->
+    <div class="qr-payment-box" id="qr-payment-box">
+      <h4>Scan QR untuk Konfirmasi Order</h4>
+      <p>Scan QR Code di bawah ini menggunakan kamera HP untuk langsung mengirim detail pesanan ke WhatsApp kasir WARMANGJI.</p>
+      <div id="wa-qrcode"></div>
+      <br>
+      <a id="wa-direct-link" class="qr-direct-link" href="#" target="_blank" rel="noopener">
+        Atau klik di sini jika membuka langsung dari HP &rarr;
+      </a>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Alamat disalin</div>
+
+  <script>
+    // =====================================================
+    // PENGATURAN & DATA MENU
+    // =====================================================
+    const CONFIG = {
+      namaUsaha: "WARMANGJI",
+      whatsapp: "6285111552606",
+    };
+
+    const ADDRESS = "Jl. Sirojul Munir No.003, RT.001, Kp Cakung, Kec. Jatiasih, Kota Bekasi, Jawa Barat 17426, Indonesia";
+
+    // Isi properti `gambar` dengan path foto masing-masing menu (contoh: "images/kopi-hitam.jpg")
+    const MENU = [
+      {
+        id: "kopi-hitam",
+        nama: "Kopi Hitam",
+        kategori: "Minuman",
+        harga: 8000,
+        deskripsi: "Kopi tubruk hitam pekat dengan aroma khas warkop.",
+        gambar: ""
+      },
+      {
+        id: "kopi-susu",
+        nama: "Kopi Susu",
+        kategori: "Minuman",
+        harga: 12000,
+        deskripsi: "Perpaduan kopi robusta dan susu kental manis yang creamy.",
+        gambar: ""
+      },
+      {
+        id: "es-teh",
+        nama: "Es Teh Manis",
+        kategori: "Minuman",
+        harga: 6000,
+        deskripsi: "Teh melati segar dingin pelepas dahaga.",
+        gambar: ""
+      },
+      {
+        id: "nasi-uduk",
+        nama: "Nasi Uduk Betawi",
+        kategori: "Makanan",
+        harga: 18000,
+        deskripsi: "Nasi uduk gurih santan lengkap dengan lauk, bawang goreng, dan sambal kacang.",
+        gambar: ""
+      },
+      {
+        id: "soto-betawi",
+        nama: "Soto Betawi",
+        kategori: "Makanan",
+        harga: 28000,
+        deskripsi: "Kuah santan susu gurih berisi daging sapi empuk, kentang, tomat, dan emping.",
+        gambar: ""
+      },
+      {
+        id: "gado-gado",
+        nama: "Gado-gado",
+        kategori: "Makanan",
+        harga: 20000,
+        deskripsi: "Sayuran segar, tahu, tempe, dan lontong dengan bumbu kacang ulek dadakan.",
+        gambar: ""
+      },
+      {
+        id: "mie-rebus",
+        nama: "Mie Rebus Warkop",
+        kategori: "Makanan",
+        harga: 12000,
+        deskripsi: "Mie rebus hangat dengan telur, sawi hijau, dan irisan cabai rawit.",
+        gambar: ""
+      },
+      {
+        id: "kerak-telor",
+        nama: "Kerak Telor",
+        kategori: "Camilan",
+        harga: 25000,
+        deskripsi: "Kuliner ikonik Betawi dari beras ketan putih, telur bebek, ebi, dan serundeng.",
+        gambar: ""
+      },
+      {
+        id: "pisang-goreng",
+        nama: "Pisang Goreng",
+        kategori: "Camilan",
+        harga: 10000,
+        deskripsi: "Pisang kepok goreng renyah hangat, cocok untuk teman ngopi.",
+        gambar: ""
+      }
+    ];
+
+    // =====================================================
+    // INISIALISASI & FUNGSI UTAMA
+    // =====================================================
+    const $ = (id) => document.getElementById(id);
+    const rupiah = (n) => "Rp" + new Intl.NumberFormat("id-ID").format(n);
+    $("year").textContent = new Date().getFullYear();
+
+    let activeCategory = "Semua";
+    const cart = {};
+
+    function showToast(message) {
+      const toast = $("toast");
+      toast.textContent = message;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2000);
+    }
+
+    $("copy-address").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(ADDRESS);
+        showToast("Alamat WARMANGJI disalin!");
+      } catch {
+        showToast("Gagal menyalin alamat");
+      }
+    });
+
+    // =====================================================
+    // RENDER KATALOG MENU & FILTER
+    // =====================================================
+    function renderMenu() {
+      const filtered = activeCategory === "Semua"
+        ? MENU
+        : MENU.filter((item) => item.kategori === activeCategory);
+
+      $("menu-grid").innerHTML = filtered.map((m) => {
+        const qty = cart[m.id] || 0;
+        const control = qty === 0
+          ? `<button class="btn-add" data-add="${m.id}" type="button">+ Pesan</button>`
+          : `<div class="stepper">
+               <button data-minus="${m.id}" type="button" aria-label="Kurangi ${m.nama}">&minus;</button>
+               <span class="qty">${qty}</span>
+               <button data-plus="${m.id}" type="button" aria-label="Tambah ${m.nama}">+</button>
+             </div>`;
+
+        return `
+          <article class="menu-card">
+            <div class="menu-thumb">
+              <img src="${m.gambar}" alt="${m.nama}" loading="lazy">
+              <span class="menu-cat-tag">${m.kategori}</span>
+            </div>
+            <div class="menu-info">
+              <div>
+                <h3 class="menu-title">${m.nama}</h3>
+                <p class="menu-desc">${m.deskripsi}</p>
+              </div>
+              <div class="menu-footer">
+                <span class="menu-price">${rupiah(m.harga)}</span>
+                ${control}
+              </div>
+            </div>
+          </article>`;
+      }).join("");
+    }
+
+    $("filter-tabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".tab-btn");
+      if (!btn) return;
+      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeCategory = btn.dataset.cat;
+      renderMenu();
+    });
+
+    function cartTotals() {
+      let count = 0, total = 0;
+      MENU.forEach((m) => {
+        const q = cart[m.id] || 0;
+        count += q;
+        total += q * m.harga;
+      });
+      return { count, total };
+    }
+
+    function updateCartBar() {
+      const { count, total } = cartTotals();
+      $("cart-count").textContent = `${count} item terpilih`;
+      $("cart-total").textContent = rupiah(total);
+      $("cart-bar").classList.toggle("show", count > 0);
+    }
+
+    function changeQty(id, delta) {
+      cart[id] = Math.max(0, (cart[id] || 0) + delta);
+      if (cart[id] === 0) delete cart[id];
+      $("qr-payment-box").classList.remove("active");
+      renderMenu();
+      updateCartBar();
+    }
+
+    $("menu-grid").addEventListener("click", (e) => {
+      const btn = e.target.closest("button");
+      if (!btn) return;
+      if (btn.dataset.add) changeQty(btn.dataset.add, 1);
+      if (btn.dataset.plus) changeQty(btn.dataset.plus, 1);
+      if (btn.dataset.minus) changeQty(btn.dataset.minus, -1);
+    });
+
+    // =====================================================
+    // CHECKOUT & SATU QR KONFIRMASI WHATSAPP
+    // =====================================================
+    function openCart() {
+      const { total } = cartTotals();
+      $("cart-list").innerHTML = MENU.filter((m) => cart[m.id]).map((m) => `
+        <li>
+          <span><strong>${cart[m.id]}&times;</strong> ${m.nama}</span>
+          <span>${rupiah(cart[m.id] * m.harga)}</span>
+        </li>
+      `).join("");
+      $("dialog-total").textContent = rupiah(total);
+      $("error").textContent = "";
+      $("qr-payment-box").classList.remove("active");
+      $("cart-dialog").showModal();
+    }
+
+    function buildWhatsAppMessage() {
+      const lines = [
+        `*KONFIRMASI PESANAN ${CONFIG.namaUsaha}*`,
+        `Nomor Meja: ${$("table-input").value.trim()}`
+      ];
+      const name = $("name-input").value.trim();
+      if (name) lines.push(`Nama: ${name}`);
+      lines.push("", "*Detail Pesanan:*");
+
+      MENU.filter((m) => cart[m.id]).forEach((m) => {
+        lines.push(`- ${cart[m.id]}x ${m.nama} (${rupiah(cart[m.id] * m.harga)})`);
+      });
+
+      lines.push("", `*Total Pembayaran: ${rupiah(cartTotals().total)}*`);
+      const note = $("note-input").value.trim();
+      if (note) lines.push(`Catatan: ${note}`);
+      lines.push("", "Mohon diproses ya, terima kasih!");
+      return lines.join("\n");
+    }
+
+    function generateWhatsAppQR() {
+      if (cartTotals().count === 0) {
+        $("error").textContent = "Pilih menu terlebih dahulu.";
+        return;
+      }
+      if (!$("table-input").value.trim()) {
+        $("error").textContent = "Harap isi nomor meja Anda terlebih dahulu.";
+        $("table-input").focus();
+        return;
+      }
+
+      $("error").textContent = "";
+      let nomor = String(CONFIG.whatsapp).replace(/\D/g, "");
+      if (nomor.startsWith("0")) nomor = "62" + nomor.slice(1);
+
+      const waUrl = `https://wa.me/${nomor}?text=${encodeURIComponent(buildWhatsAppMessage())}`;
+      const qrContainer = $("wa-qrcode");
+      qrContainer.innerHTML = "";
+
+      new QRCode(qrContainer, {
+        text: waUrl,
+        width: 210,
+        height: 210,
+        colorDark: "#092625",
+        colorLight: "#ffffff",
+        correctLevel: QRCode.CorrectLevel.M
+      });
+
+      $("wa-direct-link").href = waUrl;
+      $("qr-payment-box").classList.add("active");
+
+      // Memutar audio jika src pada #notif-audio sudah diisi
+      const audio = $("notif-audio");
+      if (audio && audio.getAttribute("src")) {
+        audio.play().catch(() => {});
+      }
+    }
+
+    $("open-cart").addEventListener("click", openCart);
+    $("close-cart").addEventListener("click", () => $("cart-dialog").close());
+    $("generate-payment-qr").addEventListener("click", generateWhatsAppQR);
+
+    // =====================================================
+    // MULAI
+    // =====================================================
+    renderMenu();
+    updateCartBar();
+  </script>
+</body>
+</html>
