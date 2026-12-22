@@ -12,8 +12,8 @@
 </head>
 <body>
 
-  <!-- ================= TOP BAR ================= -->
-  <header class="app-header no-print">
+  <!-- ================= TOP BAR ALA APLIKASI SELF-ORDER ================= -->
+  <header class="app-header">
     <div class="header-inner">
       <div class="brand">
         <div class="brand-logo">W</div>
@@ -23,6 +23,7 @@
         </div>
       </div>
 
+      <!-- Tombol Status Meja & Tipe Pesanan (Klik untuk ubah) -->
       <button type="button" class="order-mode-pill" id="open-setup-btn">
         <span class="mode-dot"></span>
         <span id="header-mode-text">Dine In &bull; Meja -</span>
@@ -31,8 +32,8 @@
     </div>
   </header>
 
-  <!-- ================= BANNER HERO ================= -->
-  <section class="container hero-banner no-print">
+  <!-- ================= BANNER HERO & PROFIL SINGKAT ================= -->
+  <section class="container hero-banner">
     <div class="hero-card">
       <div class="hero-text">
         <span class="promo-tag">SELF-ORDER DIGITAL</span>
@@ -44,19 +45,17 @@
           <a href="#video-profil">Video Profil</a>
           <span>&bull;</span>
           <a href="#lokasi">Lokasi &amp; Kontak</a>
-          <span>&bull;</span>
-          <a href="#qr-generator">Cetak QR Meja</a>
         </div>
       </div>
       <!-- ISI src DENGAN FOTO BANNER / SUASANA WARKOP ANDA -->
       <div class="hero-img-slot">
-        <img src="" alt="Banner WARMANGJI">
+        <img src="Banner.jpeg" alt="Banner WARMANGJI">
       </div>
     </div>
   </section>
 
   <!-- ================= SEARCH & STICKY CATEGORY BAR ================= -->
-  <div class="sticky-filter-bar no-print">
+  <div class="sticky-filter-bar">
     <div class="container filter-inner">
       <div class="search-box">
         <span class="search-icon">&#128269;</span>
@@ -71,8 +70,8 @@
     </div>
   </div>
 
-  <!-- ================= KATALOG MENU ================= -->
-  <main id="katalog" class="container section no-print">
+  <!-- ================= KATALOG MENU ALA APLIKASI RESTO ================= -->
+  <main id="katalog" class="container section">
     <div class="section-title-row">
       <h2 id="active-category-title">Semua Menu</h2>
       <span id="menu-count-label">9 menu tersedia</span>
@@ -80,28 +79,31 @@
     <div class="menu-grid" id="menu-grid"></div>
   </main>
 
-  <!-- ================= FASILITAS & GALERI ================= -->
-  <section id="tentang" class="container section no-print">
+  <!-- ================= FASILITAS & GALERI (SLOT FOTO KOSONG) ================= -->
+  <section id="tentang" class="container section">
     <div class="section-title-row">
       <h2>Fasilitas WARMANGJI</h2>
     </div>
     <div class="gallery-grid">
       <article class="gallery-card">
-        <img class="gallery-img" src="" alt="Area Warkop">
+        <!-- ISI src DENGAN FOTO AREA WARKOP -->
+        <img class="gallery-img" src="Area-warkop.jpeg" alt="Area Warkop">
         <div class="gallery-body">
           <h3>Area Warkop Santai</h3>
           <p>Racikan kopi hangat &amp; dingin untuk teman nongkrong santai.</p>
         </div>
       </article>
       <article class="gallery-card">
-        <img class="gallery-img" src="" alt="Masakan Betawi">
+        <!-- ISI src DENGAN FOTO MASAKAN BETAWI -->
+        <img class="gallery-img" src="Masakan-betawi.jpeg" alt="Masakan Betawi">
         <div class="gallery-body">
           <h3>Masakan Betawi Asli</h3>
           <p>Soto Betawi, Nasi Uduk, dan Gado-gado dengan resep autentik.</p>
         </div>
       </article>
       <article class="gallery-card">
-        <img class="gallery-img" src="" alt="Meeting Room">
+        <!-- ISI src DENGAN FOTO MEETING ROOM -->
+        <img class="gallery-img" src="Meeting-room.jpeg" alt="Meeting Room">
         <div class="gallery-body">
           <h3>Meeting Room Privat</h3>
           <p>Ruang rapat ber-AC &amp; Wi-Fi kencang untuk diskusi maupun kerja.</p>
@@ -110,21 +112,22 @@
     </div>
   </section>
 
-  <!-- ================= VIDEO PROFIL ================= -->
-  <section id="video-profil" class="container section no-print">
+  <!-- ================= SLOT VIDEO PROFIL (KOSONG) ================= -->
+  <section id="video-profil" class="container section">
     <div class="section-title-row">
       <h2>Suasana WARMANGJI</h2>
     </div>
     <div class="video-wrapper">
-      <video controls poster="">
-        <source src="" type="video/mp4">
-        Browser Anda tidak mendukung pemutaran video.
+      <!-- ISI src VIDEO DAN poster THUMBNAIL ANDA -->
+      <video autoplay muted loop playsinline controls poster="">
+       <source src="Suasana Warmangji.mp4" type="video/mp4">
+         Browser Anda tidak mendukung pemutaran video.
       </video>
     </div>
   </section>
 
   <!-- ================= LOKASI & INFO TOKO ================= -->
-  <section id="lokasi" class="container section no-print">
+  <section id="lokasi" class="container section">
     <div class="info-box">
       <div>
         <h3>Lokasi &amp; Informasi</h3>
@@ -152,44 +155,15 @@
     </div>
   </section>
 
-  <!-- ================= GENERATOR QR CODE MEJA ================= -->
-  <section id="qr-generator" class="container section qr-gen-section">
-    <div class="no-print">
-      <div class="section-title-row">
-        <h2>Buat QR Code Meja (Untuk Admin / Kasir)</h2>
-      </div>
-      <div class="qr-panel">
-        <div class="qr-form-row">
-          <div>
-            <label for="base-url">Alamat halaman ini (harus online agar bisa di-scan pelanggan)</label>
-            <input id="base-url" type="url" placeholder="https://namasitus.com/index.html">
-          </div>
-          <div>
-            <label for="table-count">Jumlah meja</label>
-            <input id="table-count" type="number" min="1" max="100" value="10">
-          </div>
-        </div>
-        <p class="warn" id="qr-warn" hidden>
-          Alamat ini masih lokal di komputer Anda. Upload situs ke internet (misalnya GitHub Pages atau Netlify), lalu isi alamat online-nya di atas agar QR bisa di-scan pelanggan.
-        </p>
-        <div class="qr-gen-actions">
-          <button id="generate-qr-btn" type="button" class="btn btn-primary">Buat QR Code Meja</button>
-          <button id="print-qr-btn" type="button" class="btn btn-light">Cetak Semua Kartu</button>
-        </div>
-      </div>
-    </div>
-    <div class="qr-grid" id="qr-grid"></div>
-  </section>
-
-  <footer class="container no-print">
+  <footer class="container">
     &copy; <span id="year"></span> WARMANGJI &mdash; Digital Self-Order System.
   </footer>
 
-  <!-- ================= SLOT AUDIO NOTIFIKASI ================= -->
+  <!-- ================= SLOT AUDIO NOTIFIKASI (KOSONG) ================= -->
   <audio id="notif-audio" src="" preload="none"></audio>
 
-  <!-- ================= FLOATING CART BAR ================= -->
-  <div class="cart-bar no-print" id="cart-bar">
+  <!-- ================= FLOATING CART BAR ALA GACOAN ================= -->
+  <div class="cart-bar" id="cart-bar">
     <div class="cart-bar-inner">
       <button class="cart-checkout-btn" id="open-cart" type="button">
         <div class="cart-left">
@@ -204,8 +178,8 @@
     </div>
   </div>
 
-  <!-- ================= MODAL 1: TIPE PESANAN & MEJA ================= -->
-  <dialog id="setup-dialog" aria-labelledby="setup-title" class="no-print">
+  <!-- ================= MODAL 1: PILIH TIPE PESANAN & NOMOR MEJA ================= -->
+  <dialog id="setup-dialog" aria-labelledby="setup-title">
     <h3 id="setup-title">Selamat Datang di WARMANGJI</h3>
     <p class="dialog-sub">Pilih tipe pesanan dan nomor meja Anda sebelum memesan.</p>
 
@@ -235,8 +209,8 @@
     </div>
   </dialog>
 
-  <!-- ================= MODAL 2: DETAIL VARIAN / CATATAN ITEM ================= -->
-  <dialog id="item-dialog" aria-labelledby="item-dialog-title" class="no-print">
+  <!-- ================= MODAL 2: DETAIL VARIAN / CATATAN PER ITEM ================= -->
+  <dialog id="item-dialog" aria-labelledby="item-dialog-title">
     <h3 id="item-dialog-title">Nama Menu</h3>
     <p class="dialog-sub" id="item-dialog-price">Rp0</p>
     <p class="item-dialog-desc" id="item-dialog-desc"></p>
@@ -265,7 +239,7 @@
   </dialog>
 
   <!-- ================= MODAL 3: KERANJANG & PEMBAYARAN ================= -->
-  <dialog id="cart-dialog" aria-labelledby="cart-title" class="no-print">
+  <dialog id="cart-dialog" aria-labelledby="cart-title">
     <div class="dialog-head-row">
       <h3 id="cart-title">Keranjang Pesanan</h3>
       <span class="pill-info" id="checkout-mode-badge">Dine In</span>
@@ -289,9 +263,6 @@
         <input id="name-input" type="text" placeholder="Nama Anda">
       </div>
     </div>
-
-    <label for="order-note-input">Catatan Keseluruhan (opsional)</label>
-    <textarea id="order-note-input" placeholder="Contoh: kopi tanpa gula, diantar bersamaan"></textarea>
 
     <label>Pilih Metode Pembayaran</label>
     <div class="payment-methods" id="payment-methods">
@@ -321,8 +292,8 @@
     </div>
   </dialog>
 
-  <!-- ================= MODAL 4: STRUK PESANAN, QR & WHATSAPP ================= -->
-  <dialog id="receipt-dialog" aria-labelledby="receipt-title" class="no-print">
+  <!-- ================= MODAL 4: STRUK PESANAN & QR KONFIRMASI ================= -->
+  <dialog id="receipt-dialog" aria-labelledby="receipt-title">
     <div class="receipt-card">
       <div class="receipt-status">&#10003; PESANAN TERCATAT</div>
       <h3 id="receipt-title">WARMANGJI</h3>
@@ -338,29 +309,28 @@
       </div>
       <div class="receipt-pay-method" id="receipt-pay-method">Metode: QRIS</div>
 
+      <!-- QR CODE UNTUK SCAN KASIR / KONFIRMASI -->
       <div class="receipt-qr-area">
-        <p>Tunjukkan struk ini atau scan QR di bawah untuk konfirmasi ke kasir:</p>
+        <p>Tunjukkan struk ini atau scan QR di bawah untuk konfirmasi pesanan ke kasir:</p>
         <div id="receipt-qrcode"></div>
       </div>
 
       <div class="actions">
-        <button type="button" class="btn btn-wa" id="send-wa-receipt-btn">Kirim Pesanan lewat WhatsApp</button>
         <button type="button" class="btn btn-primary" id="new-order-btn">Selesai / Pesan Baru</button>
       </div>
     </div>
   </dialog>
 
-  <div class="toast no-print" id="toast" role="status" aria-live="polite">Disalin</div>
+  <div class="toast" id="toast" role="status" aria-live="polite">Disalin</div>
 
   <script>
     // =====================================================
-    // KONFIGURASI & DATA MENU (Gabungan menu.js)
+    // KONFIGURASI & DATA MENU (Isi properti `gambar` sendiri)
     // =====================================================
     const CONFIG = {
       namaUsaha: "WARMANGJI",
       whatsapp: "6285111552606",
-      rekeningInfo: "BCA 1234567890 a.n. WARMANGJI / DANA 085111552606",
-      qrisImage: "qris.png" // Simpan gambar qris.png di folder yang sama
+      rekeningInfo: "BCA 1234567890 a.n. WARMANGJI / DANA 085111552606"
     };
 
     const ADDRESS = "Jl. Sirojul Munir No.003, RT.001, Kp Cakung, Kec. Jatiasih, Kota Bekasi, Jawa Barat 17426, Indonesia";
@@ -374,7 +344,7 @@
         deskripsi: "Kopi tubruk hitam pekat dengan aroma khas warkop.",
         varianLabel: "Pilih Penyajian",
         varian: ["Panas", "Es (Dingin)"],
-        gambar: ""
+        gambar: "Kopi-hitam.jpeg"
       },
       {
         id: "kopi-susu",
@@ -384,7 +354,7 @@
         deskripsi: "Perpaduan kopi robusta dan susu kental manis yang creamy.",
         varianLabel: "Pilih Penyajian",
         varian: ["Panas", "Es (Dingin)"],
-        gambar: ""
+        gambar: "Kopi-susu.jpeg"
       },
       {
         id: "es-teh",
@@ -394,7 +364,7 @@
         deskripsi: "Teh melati segar dingin pelepas dahaga.",
         varianLabel: "Pilih Rasa",
         varian: ["Manis", "Tawar"],
-        gambar: ""
+        gambar: "Es-teh-manis.jpeg"
       },
       {
         id: "nasi-uduk",
@@ -404,7 +374,7 @@
         deskripsi: "Nasi uduk gurih santan lengkap dengan lauk, bawang goreng, dan sambal kacang.",
         varianLabel: "Level Sambal",
         varian: ["Tidak Pedas", "Sedang", "Pedas"],
-        gambar: ""
+        gambar: "Nasi-uduk.jpeg"
       },
       {
         id: "soto-betawi",
@@ -414,7 +384,7 @@
         deskripsi: "Kuah santan susu gurih berisi daging sapi empuk, kentang, tomat, dan emping.",
         varianLabel: "Pilihan Nasi",
         varian: ["Pakai Nasi", "Tanpa Nasi"],
-        gambar: ""
+        gambar: "Soto-betawi.jpeg"
       },
       {
         id: "gado-gado",
@@ -424,7 +394,7 @@
         deskripsi: "Sayuran segar, tahu, tempe, dan lontong dengan bumbu kacang ulek dadakan.",
         varianLabel: "Level Pedas",
         varian: ["Tidak Pedas", "Sedang", "Pedas"],
-        gambar: ""
+        gambar: "Gado-gado.jpeg"
       },
       {
         id: "mie-rebus",
@@ -434,7 +404,7 @@
         deskripsi: "Mie rebus hangat dengan telur, sawi hijau, dan irisan cabai rawit.",
         varianLabel: "Level Pedas",
         varian: ["Original", "Pedas (Cabe Rawit)", "Super Pedas"],
-        gambar: ""
+        gambar: "Mie-rebus.jpeg"
       },
       {
         id: "kerak-telor",
@@ -444,7 +414,7 @@
         deskripsi: "Kuliner ikonik Betawi dari beras ketan putih, telur bebek, ebi, dan serundeng.",
         varianLabel: "Pilihan Telur",
         varian: ["Telur Ayam", "Telur Bebek"],
-        gambar: ""
+        gambar: "Kerak-telur.jpeg"
       },
       {
         id: "pisang-goreng",
@@ -454,7 +424,7 @@
         deskripsi: "Pisang kepok goreng renyah hangat, cocok untuk teman ngopi.",
         varianLabel: "Topping",
         varian: ["Original", "Cokelat Keju"],
-        gambar: ""
+        gambar: "Pisang-goreng.jpeg"
       }
     ];
 
@@ -465,21 +435,18 @@
     const rupiah = (n) => "Rp" + new Intl.NumberFormat("id-ID").format(n);
     $("year").textContent = new Date().getFullYear();
 
-    // Baca nomor meja otomatis dari QR code URL (?meja=5)
-    const tableFromUrl = (new URLSearchParams(location.search).get("meja") || "").trim();
-
     let activeCategory = "Semua";
     let searchKeyword = "";
     let orderState = {
       type: "Dine In",
-      table: tableFromUrl,
+      table: "",
       name: ""
     };
 
+    // Keranjang menyimpan array item unik berdasarkan (id + varian + catatan)
     let cartItems = [];
     let selectedMenuItem = null;
     let modalQty = 1;
-    let lastReceiptMessage = "";
 
     function showToast(msg) {
       const t = $("toast");
@@ -498,7 +465,7 @@
     });
 
     // =====================================================
-    // SETUP TIPE PESANAN & MEJA
+    // SETUP TIPE PESANAN & MEJA (ALA SELF-ORDER)
     // =====================================================
     function updateHeaderOrderMode() {
       const mejaText = orderState.type === "Dine In"
@@ -602,7 +569,7 @@
     });
 
     // =====================================================
-    // MODAL PILIH VARIAN & CATATAN ITEM
+    // MODAL PILIH VARIAN & CATATAN ITEM (ALA GACOAN)
     // =====================================================
     $("menu-grid").addEventListener("click", (e) => {
       const card = e.target.closest("[data-open-item]");
@@ -739,7 +706,7 @@
       const method = getSelectedPayment();
       const box = $("payment-detail-box");
       if (method === "QRIS") {
-        box.innerHTML = `<strong>Pembayaran QRIS</strong><p>Scan QRIS di meja/kasir sesuai total tagihan, lalu klik tombol di bawah untuk menampilkan struk.</p>`;
+        box.innerHTML = `<strong>Pembayaran QRIS</strong><p>Scan QRIS di meja/kasir sesuai total tagihan, lalu klik tombol di bawah untuk mencetak struk pesanan.</p>`;
       } else if (method === "E-Wallet / Transfer") {
         box.innerHTML = `<strong>Transfer / E-Wallet</strong><p>Kirim sesuai nominal ke: <strong>${CONFIG.rekeningInfo}</strong></p>`;
       } else {
@@ -760,12 +727,11 @@
     $("close-cart").addEventListener("click", () => $("cart-dialog").close());
 
     // =====================================================
-    // SUBMIT ORDER -> STRUK, QR KONFIRMASI & WHATSAPP
+    // SUBMIT ORDER -> TAMPILKAN STRUK & QR KONFIRMASI
     // =====================================================
     $("submit-order-btn").addEventListener("click", () => {
       const tableVal = $("table-input").value.trim();
       const nameVal = $("name-input").value.trim();
-      const generalNote = $("order-note-input").value.trim();
 
       if (orderState.type === "Dine In" && !tableVal) {
         $("error").textContent = "Harap isi nomor meja Anda.";
@@ -791,21 +757,18 @@
       $("receipt-total").textContent = rupiah(totalPrice);
       $("receipt-pay-method").textContent = `Metode Pembayaran: ${paymentMethod}`;
 
-      const msgLines = [
+      // Buat payload teks ringkas untuk QR Code konfirmasi kasir
+      const qrText = [
         `ORDER #${orderCode} - ${CONFIG.namaUsaha}`,
         `Tipe: ${orderState.type} | Meja: ${orderState.table} | Nama: ${orderState.name}`,
-        "",
-        ...cartItems.map((i) => `${i.qty}x ${i.nama}${i.variant ? ` (${i.variant})` : ""}${i.note ? ` [${i.note}]` : ""} - ${rupiah(i.qty * i.harga)}`),
-        "",
+        ...cartItems.map((i) => `${i.qty}x ${i.nama} (${i.variant || "-"})`),
         `Total: ${rupiah(totalPrice)} (${paymentMethod})`
-      ];
-      if (generalNote) msgLines.push(`Catatan: ${generalNote}`);
-      lastReceiptMessage = msgLines.join("\n");
+      ].join("\n");
 
       const qrBox = $("receipt-qrcode");
       qrBox.innerHTML = "";
       new QRCode(qrBox, {
-        text: lastReceiptMessage,
+        text: qrText,
         width: 180,
         height: 180,
         colorDark: "#092625",
@@ -822,15 +785,8 @@
       $("receipt-dialog").showModal();
     });
 
-    $("send-wa-receipt-btn").addEventListener("click", () => {
-      if (!lastReceiptMessage) return;
-      const url = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(lastReceiptMessage)}`;
-      window.open(url, "_blank", "noopener");
-    });
-
     $("new-order-btn").addEventListener("click", () => {
       cartItems = [];
-      $("order-note-input").value = "";
       renderMenu();
       updateCartBar();
       $("receipt-dialog").close();
@@ -838,60 +794,11 @@
     });
 
     // =====================================================
-    // GENERATOR QR CODE MEJA (Gabungan File QR Generator)
-    // =====================================================
-    const baseUrlInput = $("base-url");
-    baseUrlInput.value = location.href.split("?")[0].split("#")[0];
-
-    function isLocalUrl(url) {
-      return /^file:|localhost|127\.0\.0\.1|^http:\/\/192\.168\./.test(url);
-    }
-
-    function generateTableQrs() {
-      const base = baseUrlInput.value.trim();
-      const count = Math.min(100, Math.max(1, parseInt($("table-count").value, 10) || 1));
-      $("qr-warn").hidden = !isLocalUrl(base);
-
-      const grid = $("qr-grid");
-      grid.innerHTML = "";
-
-      for (let i = 1; i <= count; i++) {
-        const link = new URL(base);
-        link.searchParams.set("meja", i);
-
-        const card = document.createElement("div");
-        card.className = "qr-card";
-        card.innerHTML = `
-          <div class="qr-card-brand">${CONFIG.namaUsaha}</div>
-          <div class="qr-card-table">Meja ${i}</div>
-          <div class="qr-card-step">Scan untuk lihat menu &amp; memesan</div>
-          <div class="qr-code-box"></div>
-          <div class="qr-card-pay">
-            <div class="qr-card-step">Scan untuk membayar</div>
-            <img class="qris-img" src="${CONFIG.qrisImage}" alt="QRIS pembayaran">
-          </div>
-        `;
-        grid.appendChild(card);
-
-        new QRCode(card.querySelector(".qr-code-box"), {
-          text: link.href,
-          width: 160,
-          height: 160,
-          correctLevel: QRCode.CorrectLevel.M
-        });
-      }
-    }
-
-    $("generate-qr-btn").addEventListener("click", generateTableQrs);
-    $("print-qr-btn").addEventListener("click", () => window.print());
-
-    // =====================================================
-    // INISIALISASI
+    // MULAI APLIKASI
     // =====================================================
     renderMenu();
     updateCartBar();
     updateHeaderOrderMode();
-    generateTableQrs();
   </script>
 </body>
 </html>
